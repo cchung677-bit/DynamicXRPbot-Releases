@@ -8,7 +8,7 @@
 
 DynamicXRPbot is now available for public Android testing.
 
-[Download Latest APK](https://dynamicxrpbot.com/download) · [GitHub Releases](https://github.com/cchung677-bit/DynamicXRPbot-Releases/releases) · [Facebook](https://www.facebook.com/DynamicXRPbot) · [Telegram](https://t.me/DynamicXRPbot)
+[Download Latest APK](https://dynamicxrpbot.com/download?utm_source=github) · [GitHub Releases](https://github.com/cchung677-bit/DynamicXRPbot-Releases/releases) · [Facebook](https://www.facebook.com/DynamicXRPbot) · [Telegram](https://t.me/DynamicXRPbot)
 
 DXB is a non-custodial XRP/RLUSD grid trading assistant for the XRP Ledger. Sign in with Google to register. Before trading, confirm your age and eligibility, accept the [terms](https://dynamicxrpbot.com/terms) and verify your wallet in Xaman. See the [privacy notice](https://dynamicxrpbot.com/privacy) and [changelog](https://dynamicxrpbot.com/changelog).
 
